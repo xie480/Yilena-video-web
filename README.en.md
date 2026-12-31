@@ -1,12 +1,12 @@
-# Bilibili-inspired Video Community v1.0
+<h1 align="center">Bilibili-inspired Video Community v1.0</h1>
 
-[简体中文](README.md) · [English](README.en.md)
+<p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
 
 An original practice project built with **Spring Boot + Vue 3**, aiming to recreate the Bilibili user experience in a video community system. It includes **user-facing** and **administration** interfaces, covering search, danmaku, comments, direct messages, social posts, moderation, and analytics.
 
 > This project represents a milestone in hands-on learning. Complete source code, API documentation, and SQL scripts are available in the repository.
 
-<img src="./bili.png">
+<p align="center"><img src="./bili.png"></p>
 
 * * *
 
